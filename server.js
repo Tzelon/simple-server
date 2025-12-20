@@ -15,11 +15,12 @@ fastify.get("/api/slug", async function (request, reply) {
   if (words < 1 || words > 10) {
     return { error: "words must be between 1 and 10" };
   }
+  const delimiter = request.query.delimiter || "-";
   const selected = [];
   for (let i = 0; i < words; i++) {
     selected.push(wordsArray[Math.floor(Math.random() * wordsArray.length)]);
   }
-  return { slug: selected.join("-") };
+  return { slug: selected.join(delimiter) };
 });
 
 const start = async () => {
