@@ -2,18 +2,16 @@
   "name": "simple-server",
   "type": "module",
   "scripts": {
-    "start": "node server.js"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "fastify": "^5.6.0"
+    "fastify": "^5.6.0",
+    "opencode-ai": "^1.0.179"
   }
 }
